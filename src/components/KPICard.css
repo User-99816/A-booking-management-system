@@ -1,0 +1,18 @@
+.kpi-card{
+    display: inline-flex;
+    width: 180px;
+    background: rgb(167, 61, 167);
+    color: black;
+    font-size: 22px;
+    padding: 30px;
+    flex-direction: column;
+    border-radius: 10px;
+    margin-right: 20px;
+    overflow: hidden;
+    box-shadow: 0 0 10px  cadetblue;
+    margin-top: 10px;
+}
+
+.kpi-card h2{
+    color: white;
+}

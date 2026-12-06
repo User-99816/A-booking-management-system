@@ -1,0 +1,166 @@
+#roomPage{
+    min-height: 100vh;
+    flex: 1;
+    background: #dedfe0;
+    border-radius: 10px;
+    margin-left: 250px;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+.roomHeader{
+    padding: 30px;
+    background: rgb(241, 240, 240);
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.roomHeader button{
+    padding: 10px 14px;
+    border-radius: 12px;
+    color: black;
+    background: cadetblue;
+    font-size: 16px;
+    font-weight: 500;
+    border: none;
+}
+
+.roomHeader button:hover{
+    background: rgb(3, 110, 114);
+}
+
+#order-btns{
+    display: flex;
+    gap: 30px;
+}
+
+.book-btn{
+    border-bottom: 2px solid black;
+    font-size: 20px;
+    font-weight: 700;
+    color: black;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.clear-btn{
+    border-bottom: 2px solid red;
+    font-size: 20px;
+    font-weight: 700;
+    color: red;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.book-btn:hover{
+    transform: scale(1.05);
+}
+.clear-btn:hover{
+    transform: translateX(10px);
+}
+
+#booking-form{
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+    height: 40%;
+    background: lightblue;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+#booking-form label{
+    font-size: 26px;
+    font-weight: 600;
+    margin-left: 20px;
+}
+
+#booking-form input{
+    padding: 10px;
+    border-radius: 15px;
+    border-color: none;
+    margin-bottom: 15px;
+}
+
+#booking-form input:focus{
+    border: 2px solid fuchsia;
+    box-shadow: 0 0 8px rgba(215 , 215, 0 , 0.4);
+}
+
+#formBtn{
+    justify-content: center;
+    gap: 20px;
+    display: flex;
+}
+
+.submit-btn{
+    padding: 10px 14px;
+    color: black;
+    transition: 0.3s ease;
+    background: 0 0 8px rgba(215 , 215, 0 , 0.4);
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+.submit-btn:hover{
+    transform: scale(1.05);
+}
+
+.cancel-btn{
+    padding: 10px 14px;
+    color: black;
+    background: #dedfe0;
+    transition: 0.3s ease;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+.cancel-btn:hover{
+    transform: scale(1.05);
+}
+
+.input-container{
+    padding: 30px;
+    color: black;
+    background: fuchsia;
+    border: 1px solid #f3f4f6;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    width: 550px;
+    height: 100px;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+.input-container input{
+    margin-top: 20px;
+    padding:8px 10px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    border: none;
+}
+
+.input-container label{
+    font-size: 22px;
+    color: black;
+}
+
+.input-container button{
+    padding:8px 10px;
+    background: rgb(219, 100, 100);
+    color: black;
+    transition: background 0.3s ease;
+    width: 40%;
+    align-self: center;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 15px;
+    font-weight: 600;
+}
+
+.input-container button:hover{
+    background: red;
+}

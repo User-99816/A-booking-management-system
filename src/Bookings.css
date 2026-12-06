@@ -1,0 +1,40 @@
+.bookings-page{
+    padding: 30px;
+    background:#f8ffac ;
+    min-height: 100vh;
+    flex: 1;
+    margin-left: 250px;
+    box-sizing: border-box;
+    border-radius: 10px;
+}
+
+.bookings-header{
+    padding: 30px;
+    background: rgb(72, 151, 241);
+    overflow: hidden;
+    border-radius: 10px;
+    margin-bottom: 8px;
+    color: black;
+    font-size: 22px;
+    font-weight: 500;
+}
+
+.booking-table-section{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 8px;
+}
+
+.booking-table-section th,
+.booking-table-section td{
+    text-align: left;
+    padding: 16px;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.booking-table-section th{
+    color: #6b7280;
+    background: #f9fafb;
+}
